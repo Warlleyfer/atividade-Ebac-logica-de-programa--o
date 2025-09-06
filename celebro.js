@@ -22,6 +22,7 @@ function PegarNumero(){
  if( NumeroGerado === numeroPlayer){
     document.getElementById("mensagem").innerText= "voce acertou";
     document.getElementById("valorJogador").disabled = true;
+    document.body.style.backgroundColor = 'green'
  } else{
 vidas--;
 vidasEl.innerText = "❤️".repeat(vidas);
