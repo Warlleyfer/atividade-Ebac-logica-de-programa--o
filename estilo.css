@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+
+}
+
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    flex-direction: column;
+    overflow: hidden;
+    line-height:60px;
+    font-size: 25px;
+    background-color: #ccc;
+}
+
+input{
+    border: 2px solid black;
+    background-color: rgb(218, 213, 213);
+    border-radius:10px;
+    margin-bottom: 10px;
+}
+
+button{
+padding: 20px;
+border-radius: 5px;
+background-color:black;
+color: aliceblue;
+
+}
+
+button:hover{
+    padding: 15px;
+    border: solid black 2px;
+    color: black;
+    background-color: white;
+    transition:500ms;
+
+}
+
+h1{
+    font-size:60px;
+    padding: 20px; 
+    border: solid black 2px;
+}
