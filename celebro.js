@@ -1,5 +1,5 @@
 
-// GERA NUMERO ALEATORIO E O FAZ APARECER NA TELA.
+// GERA NUMERO ALEATORIO E O FAZ APARECER NA TELA
 
 let NumeroGerado = numeroAleatorio(); //numero gerado aleatoriamente
 let vidas = 10;
